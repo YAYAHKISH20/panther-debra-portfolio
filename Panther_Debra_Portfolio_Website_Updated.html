@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Panther Debra — Software Engineering portfolio">
+<title>Panther Debra | Software Engineering Portfolio</title>
+<style>
+:root{--bg:#071522;--panel:#102638;--panel2:#142f43;--text:#edf5f7;--muted:#b5c7d0;--accent:#9bd8a5;--line:#294457}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit}.wrap{width:min(1080px,92%);margin:auto}header{padding:72px 0 54px;background:radial-gradient(ellipse at top right,#1c4350 0,transparent 55%),var(--bg)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:20px 0}.brand{font-weight:800;letter-spacing:.3px}.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:.94rem}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.4rem,7vw,4.8rem);line-height:1.08;max-width:850px;margin:14px 0}.hero p{max-width:680px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;text-decoration:none;padding:11px 18px;border-radius:999px;border:1px solid var(--accent);font-weight:700}.primary{background:var(--accent);color:#092016}.secondary{color:var(--text)}
+section{padding:48px 0;border-top:1px solid var(--line)}h2{font-size:1.8rem;margin:0 0 18px}h3{margin:0 0 8px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.tags{display:flex;gap:9px;flex-wrap:wrap}.tag{background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:6px 12px;color:#d8e7eb;font-size:.9rem}
+.project{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,1fr);gap:25px;align-items:center}.project img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}.project-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+footer{padding:30px 0;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:700px){.project{grid-template-columns:1fr}header{padding-top:38px}.navlinks{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav><div class="brand">PANTHER DEBRA</div><div class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+  <div class="hero">
+   <div class="eyebrow">Software Engineering Portfolio</div>
+   <h1>Building thoughtful digital experiences.</h1>
+   <p>Hello, I’m <strong>Panther Debra</strong>, a Software Engineering graduate from Moringa School, specialising in Full-Stack Software Development. I enjoy learning, solving problems, and building useful web experiences.</p>
+   <div class="actions"><a class="btn primary" href="https://github.com/YAYAHKISH20" target="_blank" rel="noopener">Visit My GitHub</a><a class="btn secondary" href="https://www.linkedin.com/in/panther-yaya-7654b9438/" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="about"><h2>About Me</h2><p class="muted">I am a Software Engineering graduate with a focus on full-stack development. My learning has included building web interfaces, working with application logic, and using databases to support software projects. I value collaboration, continuous learning, and practical problem-solving.</p></section>
+ <section id="education"><h2>Education</h2><div class="card"><h3>Moringa School</h3><p class="muted">Software Engineering — Full-Stack Software Development</p><p class="muted">Completed: December 2026</p></div></section>
+ <section id="skills"><h2>Technical Skills</h2><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">React</span><span class="tag">Flask</span><span class="tag">SQL</span></div></section>
+ <section id="projects"><h2>Featured Project</h2><div class="card project">
+  <div><div class="eyebrow">Capstone Project</div><h3>Bread &amp; Basket</h3>
+   <p class="muted">Bread &amp; Basket is a proposed web-based platform that seeks to bridge this gap by connecting consumers with wholesalers through organised group purchasing. The system will aggregate consumer demand, facilitate access to wholesale-priced products and coordinate the purchasing and fulfilment process.</p>
+   <p class="muted">The description reflects the project’s aims and proposal, rather than a claim that every intended feature is implemented.</p>
+   <div class="project-actions"><a class="btn primary" href="https://bread-and-basket.vercel.app/" target="_blank" rel="noopener">Live Demo</a><a class="btn secondary" href="https://github.com/SDF-FTH18M6-Capstones/Bread-and-Basket" target="_blank" rel="noopener">View Source Code</a></div>
+  </div>
+  <div><img src="assets/bread-and-basket-preview.jpg" alt="Screenshot of the Bread and Basket homepage"></div>
+ </div></section>
+ <section id="contact"><h2>Get in Touch</h2><div class="card"><p>Email: <a href="mailto:pantheryaya1@gmail.com">pantheryaya1@gmail.com</a></p><p>GitHub: <a href="https://github.com/YAYAHKISH20" target="_blank" rel="noopener">github.com/YAYAHKISH20</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/panther-yaya-7654b9438/" target="_blank" rel="noopener">Panther Debra on LinkedIn</a></p></div></section>
+</main>
+<footer><div class="wrap">© 2026 Panther Debra · Software Engineering Portfolio</div></footer>
+</body></html>
